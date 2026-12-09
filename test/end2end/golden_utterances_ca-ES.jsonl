@@ -1,0 +1,13 @@
+{"utterance": "mostra les fotos de Summer", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "album.intent", "machine_generated": true}
+{"utterance": "quantes fotos tens", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "quantes fotos hi ha al marc de fotos", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "quins àlbums tens", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "desactiva el marc de fotos com a estalvi de pantalla", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "desactiva el marc de fotos", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "cap foto com a estalvi de pantalla", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "activa el marc de fotos com a estalvi de pantalla", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "activa el marc de fotos", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "fes servir les meves fotos com a estalvi de pantalla", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "mostra les meves fotos", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "mostra les nostres imatges", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "mostra les fotos", "lang": "ca-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

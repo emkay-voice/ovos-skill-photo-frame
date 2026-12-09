@@ -1,0 +1,18 @@
+{
+ "say": {
+  "showing": [
+   "Her er bildene dine.",
+   "Bildene dine."
+  ],
+  "showing_album": "Bildene fra {album}.",
+  "no_pictures": "Det er ingen bilder ennå. Legg inn noen på fotorammens side i kontrollpanelet.",
+  "no_album": "Jeg finner ikke det albumet. Du har {albums}.",
+  "no_albums": "Det er ingen album - bare løse bilder.",
+  "count": "Det er {count} bilder i fotorammen.",
+  "count_albums": "Det er {count} bilder i fotorammen, i {albums} album: {names}.",
+  "off": "Bildene dine kommer ikke av seg selv nå. Si \"vis mine bilder\" når du vil se dem.",
+  "on": "Bildene dine kommer på skjermen når det har vært stille i {minutes} minutter.",
+  "on_empty": "Greit - så snart det er bilder, kommer de når det er stille.",
+  "and": "og"
+ }
+}

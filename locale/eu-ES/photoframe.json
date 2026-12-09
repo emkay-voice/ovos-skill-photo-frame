@@ -1,0 +1,18 @@
+{
+ "say": {
+  "showing": [
+   "Hemen dituzu zure argazkiak.",
+   "Zure argazkiak."
+  ],
+  "showing_album": "{album} albumeko argazkiak.",
+  "no_pictures": "Oraindik ez dago argazkirik. Gehitu batzuk kontrol paneleko argazki markoaren orrian.",
+  "no_album": "Ez dut album hori aurkitzen. Hauek dituzu: {albums}.",
+  "no_albums": "Ez dago albumik, argazki solteak bakarrik.",
+  "count": "{count} argazki daude argazki markoan.",
+  "count_albums": "{count} argazki daude argazki markoan, {albums} albumetan: {names}.",
+  "off": "Zure argazkiak ez dira berez agertuko orain. Esan \"erakutsi nire argazkiak\" ikusi nahi dituzunean.",
+  "on": "Zure argazkiak pantailan agertzen dira {minutes} minutuz isilik egon ondoren.",
+  "on_empty": "Ados, argazkiak daudenean, isiltasunean agertuko dira.",
+  "and": "eta"
+ }
+}

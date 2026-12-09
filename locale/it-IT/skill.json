@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-photo-frame.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-photo-frame",
+  "package_name": "ovos-skill-photo-frame",
+  "pip_spec": "ovos-skill-photo-frame",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Cornice digitale",
+  "description": "Le tue foto sullo schermo, una alla volta, in dissolvenza morbida verso la successiva: quando c'è silenzio o appena lo chiedi. Le foto arrivano da una cartella o da un indirizzo web; ne carichi di nuove nel pannello di controllo, ridotte e senza posizione.",
+  "examples": [
+    "mostra le mie foto",
+    "mostra le foto di Summer",
+    "foto successiva",
+    "metti in pausa le foto",
+    "ferma le foto",
+    "disattiva la cornice come salvaschermo",
+    "quante foto hai"
+  ],
+  "tags": [
+    "emkay",
+    "photos",
+    "pictures",
+    "photo-frame",
+    "slideshow",
+    "screensaver"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png"
+}

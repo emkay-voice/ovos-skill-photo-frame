@@ -1,0 +1,13 @@
+{"utterance": "vis bildene fra Summer", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "album.intent", "machine_generated": true}
+{"utterance": "hvor mange bilder har du", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "hvor mange bilder er det i fotorammen", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "hvilke album har du", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "slå av fotorammen som skjermsparer", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "slå av fotorammen", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "ingen bilder som skjermsparer", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "slå på fotorammen som skjermsparer", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "slå på fotorammen", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "bruk bildene mine som skjermsparer", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "vis mine bilder", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "vis våre foto", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "vis bildene", "lang": "nb-NO", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

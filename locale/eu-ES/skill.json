@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-photo-frame.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-photo-frame",
+  "package_name": "ovos-skill-photo-frame",
+  "pip_spec": "ovos-skill-photo-frame",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Argazki markoa",
+  "description": "Zure argazkiak pantailan, banan-banan, leunki hurrengora igarotzen - isiltasunean, edo eskatu bezain laster. Argazkiak karpeta batetik edo web helbide batetik datoz; berriak kontrol panelean igotzen dituzu, txikituta eta kokapenik gabe.",
+  "examples": [
+    "erakutsi nire argazkiak",
+    "erakutsi Summer albumeko argazkiak",
+    "hurrengo argazkia",
+    "pausatu argazkiak",
+    "gelditu argazkiak",
+    "desaktibatu argazki markoa pantaila babesle gisa",
+    "zenbat argazki dituzu"
+  ],
+  "tags": [
+    "emkay",
+    "photos",
+    "pictures",
+    "photo-frame",
+    "slideshow",
+    "screensaver"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png"
+}

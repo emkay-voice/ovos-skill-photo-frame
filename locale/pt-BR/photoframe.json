@@ -1,0 +1,18 @@
+{
+ "say": {
+  "showing": [
+   "Aqui estão suas fotos.",
+   "Suas fotos."
+  ],
+  "showing_album": "As fotos de {album}.",
+  "no_pictures": "Ainda não há fotos. Adicione algumas na página do porta-retrato no painel de controle.",
+  "no_album": "Não encontro esse álbum. Você tem {albums}.",
+  "no_albums": "Não há álbuns, só fotos soltas.",
+  "count": "Há {count} fotos no porta-retrato.",
+  "count_albums": "Há {count} fotos no porta-retrato, em {albums} álbuns: {names}.",
+  "off": "Suas fotos não vão mais aparecer sozinhas. Diga \"mostre minhas fotos\" quando quiser vê-las.",
+  "on": "Suas fotos aparecem quando fica em silêncio por {minutes} minutos.",
+  "on_empty": "Certo, assim que houver fotos, elas aparecem quando estiver em silêncio.",
+  "and": "e"
+ }
+}

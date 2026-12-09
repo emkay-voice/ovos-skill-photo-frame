@@ -1,0 +1,18 @@
+{
+ "say": {
+  "showing": [
+   "Aquí tens les teves fotos.",
+   "Les teves fotos."
+  ],
+  "showing_album": "Les fotos de {album}.",
+  "no_pictures": "Encara no hi ha fotos. Afegeix-ne a la pàgina del marc de fotos del tauler de control.",
+  "no_album": "No trobo aquest àlbum. Tens {albums}.",
+  "no_albums": "No hi ha àlbums, només fotos soltes.",
+  "count": "Hi ha {count} fotos al marc de fotos.",
+  "count_albums": "Hi ha {count} fotos al marc de fotos, en {albums} àlbums: {names}.",
+  "off": "Les teves fotos ja no apareixeran soles. Digues \"mostra les meves fotos\" quan les vulguis veure.",
+  "on": "Les teves fotos apareixen quan fa {minutes} minuts que hi ha silenci.",
+  "on_empty": "D'acord, tan aviat com hi hagi fotos, apareixeran quan hi hagi silenci.",
+  "and": "i"
+ }
+}

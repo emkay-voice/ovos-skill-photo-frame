@@ -1,0 +1,118 @@
+{
+ "$schema": "https://raw.githubusercontent.com/OpenVoiceOS/ovos-control-panel/dev/docs/controlpanel.schema.json",
+ "controlpanel": 1,
+ "id": "photo-frame",
+ "title": "photoframe.title",
+ "group": "everyday",
+ "order": 71,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.photoframe.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "photoframe.intro"
+  },
+  {
+   "type": "status",
+   "query": "ovos.photoframe.status",
+   "refresh": 10,
+   "rows": [
+    {"label": "photoframe.pictures_count", "value": "{count}"},
+    {"label": "photoframe.albums", "value": "{album_names}", "empty": "common.none"},
+    {"label": "photoframe.web", "value": "{web}", "when": "web"},
+    {"text": "photoframe.empty", "when": "empty"}
+   ],
+   "actions": [
+    {"label": "photoframe.show_now", "send": "ovos.photoframe.start", "done": "photoframe.shown", "when": "!empty"},
+    {"label": "photoframe.next", "send": "ovos.photoframe.next", "answer": false, "when": "shown"},
+    {"label": "photoframe.hide", "send": "ovos.photoframe.stop", "when": "shown"}
+   ]
+  },
+  {
+   "type": "upload",
+   "heading": "photoframe.upload",
+   "send": "ovos.photoframe.upload",
+   "accept": [".jpg", ".jpeg", ".png", ".webp", ".gif"],
+   "max_mb": 40,
+   "field": {"name": "album", "label": "photoframe.album", "max_length": 80}
+  },
+  {
+   "type": "text",
+   "text": "photoframe.upload_note"
+  },
+  {
+   "type": "list",
+   "heading": "photoframe.pictures",
+   "query": "ovos.photoframe.pictures",
+   "key": "id",
+   "title": "{name}",
+   "text": "{album}",
+   "meta": "photoframe.taken",
+   "empty": "photoframe.none_yet",
+   "filter": {"by": "album", "label": "photoframe.album"},
+   "hide_empty": true,
+   "actions": [
+    {"label": "photoframe.show_this", "send": "ovos.photoframe.show", "done": "photoframe.shown"},
+    {"label": "common.delete", "send": "ovos.photoframe.delete", "when": "!web",
+     "confirm": "photoframe.delete_sure", "done": "photoframe.deleted"}
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "photoframe.settings",
+   "save": {"settings": true},
+   "fields": [
+    {"name": "enabled", "label": "photoframe.enabled", "type": "checkbox", "default": true,
+     "hint": "photoframe.enabled_hint"},
+    {"name": "idle_minutes", "label": "photoframe.idle_minutes", "type": "slider", "default": 5, "min": 1, "max": 60, "step": 1},
+    {"name": "seconds", "label": "photoframe.seconds", "type": "slider", "default": 20, "min": 5, "max": 300, "step": 5},
+    {"name": "fade", "label": "photoframe.fade", "type": "slider", "default": 2, "min": 0, "max": 6, "step": 0.5},
+    {"name": "order", "label": "photoframe.order", "type": "select", "default": "shuffle",
+     "options": [
+      {"value": "shuffle", "label": "photoframe.order.shuffle"},
+      {"value": "date", "label": "photoframe.order.date"},
+      {"value": "name", "label": "photoframe.order.name"}
+     ]},
+    {"name": "fit", "label": "photoframe.fit", "type": "select", "default": "whole",
+     "options": [
+      {"value": "whole", "label": "photoframe.fit.whole"},
+      {"value": "fill", "label": "photoframe.fit.fill"}
+     ]},
+    {"name": "zoom", "label": "photoframe.zoom", "type": "checkbox", "default": false},
+    {"name": "clock", "label": "photoframe.clock", "type": "checkbox", "default": false},
+    {"name": "date", "label": "photoframe.date", "type": "checkbox", "default": false},
+    {"name": "night", "label": "photoframe.night", "type": "checkbox", "default": false},
+    {"name": "night_from", "label": "photoframe.night_from", "type": "text", "default": "23:00", "max_length": 5,
+     "show_when": {"night": true}},
+    {"name": "night_to", "label": "photoframe.night_to", "type": "text", "default": "07:00", "max_length": 5,
+     "show_when": {"night": true}}
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "photoframe.sources",
+   "advanced": true,
+   "save": {"settings": true},
+   "fields": [
+    {"name": "urls", "label": "photoframe.urls", "type": "lines", "hint": "photoframe.urls_hint", "max_length": 2000},
+    {"name": "refresh_hours", "label": "photoframe.refresh_hours", "type": "number", "default": 6, "min": 1, "max": 168},
+    {"name": "folder", "label": "photoframe.folder", "type": "text", "hint": "photoframe.folder_hint", "max_length": 300},
+    {"name": "size", "label": "photoframe.size", "type": "select", "default": "1920",
+     "options": [
+      {"value": "1280", "label": "photoframe.size.1280"},
+      {"value": "1920", "label": "photoframe.size.1920"},
+      {"value": "2560", "label": "photoframe.size.2560"},
+      {"value": "0", "label": "photoframe.size.0"}
+     ]},
+    {"name": "quality", "label": "photoframe.quality", "type": "slider", "default": 85, "min": 50, "max": 95, "step": 5}
+   ]
+  },
+  {
+   "type": "actions",
+   "advanced": true,
+   "actions": [
+    {"label": "photoframe.refresh", "send": "ovos.photoframe.refresh", "done": "photoframe.refreshing"}
+   ]
+  }
+ ]
+}

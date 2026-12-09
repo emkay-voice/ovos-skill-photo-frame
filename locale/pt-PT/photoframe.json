@@ -1,0 +1,18 @@
+{
+ "say": {
+  "showing": [
+   "Aqui estão as tuas fotos.",
+   "As tuas fotos."
+  ],
+  "showing_album": "As fotos de {album}.",
+  "no_pictures": "Ainda não há fotos. Adiciona algumas na página da moldura no painel de controlo.",
+  "no_album": "Não encontro esse álbum. Tens {albums}.",
+  "no_albums": "Não há álbuns, só fotos soltas.",
+  "count": "Há {count} fotos na moldura.",
+  "count_albums": "Há {count} fotos na moldura, em {albums} álbuns: {names}.",
+  "off": "As tuas fotos já não vão aparecer sozinhas. Diz \"mostra as minhas fotos\" quando as quiseres ver.",
+  "on": "As tuas fotos aparecem quando está em silêncio há {minutes} minutos.",
+  "on_empty": "Está bem, assim que houver fotos, aparecem quando estiver em silêncio.",
+  "and": "e"
+ }
+}

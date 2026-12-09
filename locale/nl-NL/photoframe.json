@@ -1,0 +1,18 @@
+{
+ "say": {
+  "showing": [
+   "Hier zijn je foto's.",
+   "Je foto's."
+  ],
+  "showing_album": "De foto's uit {album}.",
+  "no_pictures": "Er zijn nog geen foto's. Voeg ze toe op de pagina van de fotolijst in het configuratiescherm.",
+  "no_album": "Dat album kan ik niet vinden. Je hebt {albums}.",
+  "no_albums": "Er zijn geen albums - alleen losse foto's.",
+  "count": "Er staan {count} foto's in de fotolijst.",
+  "count_albums": "Er staan {count} foto's in de fotolijst, in {albums} albums: {names}.",
+  "off": "Je foto's komen nu niet meer vanzelf. Zeg \"laat mijn foto's zien\" als je ze wilt zien.",
+  "on": "Je foto's komen op het scherm als het {minutes} minuten stil is geweest.",
+  "on_empty": "Goed - zodra er foto's zijn, komen ze als het stil is.",
+  "and": "en"
+ }
+}

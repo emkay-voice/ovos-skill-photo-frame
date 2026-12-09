@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-photo-frame.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-photo-frame",
+  "package_name": "ovos-skill-photo-frame",
+  "pip_spec": "ovos-skill-photo-frame",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Fotolijst",
+  "description": "Je eigen foto's op het scherm, één voor één, zacht overvloeiend in de volgende - als het stil is, of zodra je erom vraagt. De foto's komen uit een map of van een webadres; nieuwe upload je in het configuratiescherm, verkleind en zonder locatiegegevens.",
+  "examples": [
+    "laat mijn foto's zien",
+    "laat de foto's uit Summer zien",
+    "volgende foto",
+    "pauzeer de foto's",
+    "stop de foto's",
+    "zet de fotolijst uit als schermbeveiliging",
+    "hoeveel foto's heb je"
+  ],
+  "tags": [
+    "emkay",
+    "photos",
+    "pictures",
+    "photo-frame",
+    "slideshow",
+    "screensaver"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png"
+}

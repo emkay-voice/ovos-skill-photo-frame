@@ -1,0 +1,13 @@
+{"utterance": "mostra as fotos de Summer", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "album.intent", "machine_generated": true}
+{"utterance": "quantas fotos tens", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "quantas fotos há na moldura", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "que álbuns tens", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "desliga a moldura como protetor de ecrã", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "desliga a moldura", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "sem fotos como protetor de ecrã", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "liga a moldura como protetor de ecrã", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "liga a moldura", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "usa as minhas fotos como protetor de ecrã", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "mostra as minhas fotos", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "mostra as nossas fotos", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "mostra as fotos", "lang": "pt-PT", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

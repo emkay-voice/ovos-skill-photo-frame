@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-photo-frame.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-photo-frame",
+  "package_name": "ovos-skill-photo-frame",
+  "pip_spec": "ovos-skill-photo-frame",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Porta-retrato digital",
+  "description": "Suas próprias fotos na tela, uma de cada vez, passando suavemente para a próxima - quando está em silêncio ou assim que você pedir. As fotos vêm de uma pasta ou de um endereço web; você envia novas no painel de controle, reduzidas e sem a localização.",
+  "examples": [
+    "mostre minhas fotos",
+    "mostre as fotos de Summer",
+    "próxima foto",
+    "pause as fotos",
+    "pare as fotos",
+    "desligue o porta-retrato como protetor de tela",
+    "quantas fotos você tem"
+  ],
+  "tags": [
+    "emkay",
+    "photos",
+    "pictures",
+    "photo-frame",
+    "slideshow",
+    "screensaver"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png"
+}

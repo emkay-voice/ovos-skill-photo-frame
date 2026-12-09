@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-photo-frame.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-photo-frame",
+  "package_name": "ovos-skill-photo-frame",
+  "pip_spec": "ovos-skill-photo-frame",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Fotoram",
+  "description": "Dina egna bilder på skärmen, en i taget, som tonar mjukt över i nästa - när det är tyst, eller så fort du ber om det. Bilderna kommer från en mapp eller en webbadress, och du laddar upp nya i kontrollpanelen; de görs mindre och platsinformationen tas bort först.",
+  "examples": [
+    "visa mina bilder",
+    "visa bilderna från Summer",
+    "nästa bild",
+    "pausa bilderna",
+    "stoppa bilderna",
+    "stäng av fotoramen som skärmsläckare",
+    "hur många bilder har du"
+  ],
+  "tags": [
+    "emkay",
+    "photos",
+    "pictures",
+    "photo-frame",
+    "slideshow",
+    "screensaver"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png"
+}

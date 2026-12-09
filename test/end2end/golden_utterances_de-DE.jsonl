@@ -1,0 +1,13 @@
+{"utterance": "zeig die bilder aus Summer", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "album.intent", "machine_generated": true}
+{"utterance": "wie viele bilder hast du", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "wie viele fotos hast du", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "wie viele bilder sind im bilderrahmen", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "schalte den bilderrahmen als bildschirmschoner aus", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "schalte den bilderrahmen aus", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "keine bilder als bildschirmschoner", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "schalte den bilderrahmen als bildschirmschoner ein", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "schalte den bilderrahmen ein", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "nutze meine bilder als bildschirmschoner", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "zeig meine bilder", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "zeig unsere fotos", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "zeig die bilder", "lang": "de-DE", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

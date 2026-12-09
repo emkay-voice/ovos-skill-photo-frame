@@ -1,0 +1,18 @@
+{
+ "say": {
+  "showing": [
+   "Ecco le tue foto.",
+   "Le tue foto."
+  ],
+  "showing_album": "Le foto di {album}.",
+  "no_pictures": "Non ci sono ancora foto. Aggiungine alcune nella pagina della cornice nel pannello di controllo.",
+  "no_album": "Non trovo quell'album. Hai {albums}.",
+  "no_albums": "Non ci sono album, solo foto sciolte.",
+  "count": "Ci sono {count} foto nella cornice.",
+  "count_albums": "Ci sono {count} foto nella cornice, in {albums} album: {names}.",
+  "off": "Le tue foto non arriveranno più da sole. Di' \"mostra le mie foto\" quando vuoi vederle.",
+  "on": "Le tue foto compaiono dopo {minutes} minuti di silenzio.",
+  "on_empty": "Va bene, appena ci saranno foto, arriveranno quando c'è silenzio.",
+  "and": "e"
+ }
+}

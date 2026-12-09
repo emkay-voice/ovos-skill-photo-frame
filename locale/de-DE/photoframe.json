@@ -1,0 +1,18 @@
+{
+ "say": {
+  "showing": [
+   "Hier sind deine Bilder.",
+   "Deine Bilder."
+  ],
+  "showing_album": "Die Bilder aus {album}.",
+  "no_pictures": "Es gibt noch keine Bilder. Füge welche auf der Seite des Bilderrahmens im Control Panel hinzu.",
+  "no_album": "Dieses Album finde ich nicht. Du hast {albums}.",
+  "no_albums": "Es gibt keine Alben - nur einzelne Bilder.",
+  "count": "Im Bilderrahmen sind {count} Bilder.",
+  "count_albums": "Im Bilderrahmen sind {count} Bilder in {albums} Alben: {names}.",
+  "off": "Deine Bilder kommen jetzt nicht mehr von selbst. Sag \"zeig meine Bilder\", wenn du sie sehen willst.",
+  "on": "Deine Bilder erscheinen, wenn es {minutes} Minuten still war.",
+  "on_empty": "Gut - sobald es Bilder gibt, kommen sie, wenn es still ist.",
+  "and": "und"
+ }
+}

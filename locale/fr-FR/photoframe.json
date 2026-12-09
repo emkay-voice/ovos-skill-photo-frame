@@ -1,0 +1,18 @@
+{
+ "say": {
+  "showing": [
+   "Voici tes photos.",
+   "Tes photos."
+  ],
+  "showing_album": "Les photos de {album}.",
+  "no_pictures": "Il n'y a pas encore de photos. Ajoutes-en sur la page du cadre photo dans le panneau de contrôle.",
+  "no_album": "Je ne trouve pas cet album. Tu as {albums}.",
+  "no_albums": "Il n'y a pas d'albums - seulement des photos.",
+  "count": "Il y a {count} photos dans le cadre photo.",
+  "count_albums": "Il y a {count} photos dans le cadre photo, dans {albums} albums : {names}.",
+  "off": "Tes photos ne viendront plus d'elles-mêmes. Dis \"montre mes photos\" quand tu veux les voir.",
+  "on": "Tes photos s'affichent après {minutes} minutes de calme.",
+  "on_empty": "D'accord - dès qu'il y aura des photos, elles viendront quand c'est calme.",
+  "and": "et"
+ }
+}

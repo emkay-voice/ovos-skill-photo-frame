@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-photo-frame.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-photo-frame",
+  "package_name": "ovos-skill-photo-frame",
+  "pip_spec": "ovos-skill-photo-frame",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Fotoramme",
+  "description": "Dine egne bilder på skjermen, ett om gangen, som glir mykt over i det neste - når det er stille, eller så snart du ber om det. Bildene kommer fra en mappe eller en nettadresse, og du laster opp nye i kontrollpanelet; de gjøres mindre og får stedsinformasjonen fjernet først.",
+  "examples": [
+    "vis mine bilder",
+    "vis bildene fra Summer",
+    "neste bilde",
+    "pause bildene",
+    "stopp bildene",
+    "slå av fotorammen som skjermsparer",
+    "hvor mange bilder har du"
+  ],
+  "tags": [
+    "emkay",
+    "photos",
+    "pictures",
+    "photo-frame",
+    "slideshow",
+    "screensaver"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png"
+}

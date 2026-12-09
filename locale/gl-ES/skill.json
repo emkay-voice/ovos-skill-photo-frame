@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-photo-frame.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-photo-frame",
+  "package_name": "ovos-skill-photo-frame",
+  "pip_spec": "ovos-skill-photo-frame",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Marco de fotos",
+  "description": "As túas propias fotos na pantalla, unha a unha, fundíndose suavemente coa seguinte: cando hai silencio ou en canto o pidas. As fotos veñen dun cartafol ou dun enderezo web; subes novas no panel de control, reducidas e sen a súa localización.",
+  "examples": [
+    "amosa as miñas fotos",
+    "amosa as fotos de Summer",
+    "seguinte foto",
+    "pausa as fotos",
+    "para as fotos",
+    "desactiva o marco de fotos como protector de pantalla",
+    "cantas fotos tes"
+  ],
+  "tags": [
+    "emkay",
+    "photos",
+    "pictures",
+    "photo-frame",
+    "slideshow",
+    "screensaver"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png"
+}

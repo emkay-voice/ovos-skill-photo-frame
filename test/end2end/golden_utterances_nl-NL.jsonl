@@ -1,0 +1,13 @@
+{"utterance": "laat de foto's uit Summer zien", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "album.intent", "machine_generated": true}
+{"utterance": "hoeveel foto's heb je", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "hoeveel foto's staan er in de fotolijst", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "welke albums heb je", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "zet de fotolijst uit als schermbeveiliging", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "zet de fotolijst uit", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "geen foto's als schermbeveiliging", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "zet de fotolijst aan als schermbeveiliging", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "zet de fotolijst aan", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "gebruik mijn foto's als schermbeveiliging", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "laat mijn foto's zien", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "laat onze afbeeldingen zien", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "laat de foto's zien", "lang": "nl-NL", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-photo-frame.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-photo-frame",
+  "package_name": "ovos-skill-photo-frame",
+  "pip_spec": "ovos-skill-photo-frame",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Bilderrahmen",
+  "description": "Deine eigenen Bilder auf dem Bildschirm, eins nach dem anderen, sanft überblendet - wenn es still ist oder sobald du darum bittest. Die Bilder kommen aus einem Ordner oder von einer Webadresse; neue lädst du im Control Panel hoch, verkleinert und ohne Ortsangaben.",
+  "examples": [
+    "zeig meine bilder",
+    "zeig die bilder aus Summer",
+    "nächstes bild",
+    "pausiere die bilder",
+    "stopp die bilder",
+    "schalte den bilderrahmen als bildschirmschoner aus",
+    "wie viele bilder hast du"
+  ],
+  "tags": [
+    "emkay",
+    "photos",
+    "pictures",
+    "photo-frame",
+    "slideshow",
+    "screensaver"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png"
+}

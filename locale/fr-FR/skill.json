@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-photo-frame.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-photo-frame",
+  "package_name": "ovos-skill-photo-frame",
+  "pip_spec": "ovos-skill-photo-frame",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Cadre photo",
+  "description": "Tes propres photos à l'écran, une à la fois, en fondu doux vers la suivante - quand c'est calme, ou dès que tu le demandes. Les photos viennent d'un dossier ou d'une adresse web ; tu en ajoutes dans le panneau de contrôle, réduites et sans leur position.",
+  "examples": [
+    "montre mes photos",
+    "montre les photos de Summer",
+    "photo suivante",
+    "mets les photos en pause",
+    "arrête les photos",
+    "désactive le cadre photo comme économiseur d'écran",
+    "combien de photos as-tu"
+  ],
+  "tags": [
+    "emkay",
+    "photos",
+    "pictures",
+    "photo-frame",
+    "slideshow",
+    "screensaver"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png"
+}

@@ -1,0 +1,18 @@
+{
+ "say": {
+  "showing": [
+   "Aquí tes as túas fotos.",
+   "As túas fotos."
+  ],
+  "showing_album": "As fotos de {album}.",
+  "no_pictures": "Aínda non hai fotos. Engade algunhas na páxina do marco de fotos do panel de control.",
+  "no_album": "Non atopo ese álbum. Tes {albums}.",
+  "no_albums": "Non hai álbums, só fotos soltas.",
+  "count": "Hai {count} fotos no marco de fotos.",
+  "count_albums": "Hai {count} fotos no marco de fotos, en {albums} álbums: {names}.",
+  "off": "As túas fotos xa non aparecerán soas. Di \"amosa as miñas fotos\" cando as queiras ver.",
+  "on": "As túas fotos aparecen cando leva {minutes} minutos en silencio.",
+  "on_empty": "De acordo, en canto haxa fotos, aparecerán cando estea en silencio.",
+  "and": "e"
+ }
+}

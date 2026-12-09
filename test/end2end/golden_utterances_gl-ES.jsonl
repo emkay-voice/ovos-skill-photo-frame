@@ -1,0 +1,13 @@
+{"utterance": "amosa as fotos de Summer", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "album.intent", "machine_generated": true}
+{"utterance": "cantas fotos tes", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "cantas fotos hai no marco de fotos", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "que álbums tes", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "desactiva o marco de fotos como protector de pantalla", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "desactiva o marco de fotos", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "sen fotos como protector de pantalla", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "activa o marco de fotos como protector de pantalla", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "activa o marco de fotos", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "usa as miñas fotos como protector de pantalla", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "amosa as miñas fotos", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "amosa as nosas imaxes", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "amosa as fotos", "lang": "gl-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

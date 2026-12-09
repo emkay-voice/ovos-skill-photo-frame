@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-photo-frame.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-photo-frame",
+  "package_name": "ovos-skill-photo-frame",
+  "pip_spec": "ovos-skill-photo-frame",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Photo frame",
+  "description": "Your own pictures on the screen, one at a time, each fading gently into the next - when it's quiet, or as soon as you ask. Pictures come from a folder or a web address, and you upload new ones in the control panel; they are made smaller and stripped of their location first.",
+  "examples": [
+    "show my pictures",
+    "show the pictures from Summer",
+    "next picture",
+    "pause the pictures",
+    "stop the pictures",
+    "turn off the photo frame as screensaver",
+    "how many pictures do you have?"
+  ],
+  "tags": [
+    "emkay",
+    "photos",
+    "pictures",
+    "photo-frame",
+    "slideshow",
+    "screensaver"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png"
+}

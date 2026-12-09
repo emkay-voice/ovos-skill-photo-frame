@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-photo-frame.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-photo-frame",
+  "package_name": "ovos-skill-photo-frame",
+  "pip_spec": "ovos-skill-photo-frame",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Moldura digital",
+  "description": "As tuas próprias fotos no ecrã, uma de cada vez, a desvanecer suavemente para a seguinte - quando está em silêncio, ou assim que pedires. As fotos vêm de uma pasta ou de um endereço web; carregas novas no painel de controlo, reduzidas e sem a localização.",
+  "examples": [
+    "mostra as minhas fotos",
+    "mostra as fotos de Summer",
+    "próxima foto",
+    "pausa as fotos",
+    "para as fotos",
+    "desliga a moldura como protetor de ecrã",
+    "quantas fotos tens"
+  ],
+  "tags": [
+    "emkay",
+    "photos",
+    "pictures",
+    "photo-frame",
+    "slideshow",
+    "screensaver"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png"
+}

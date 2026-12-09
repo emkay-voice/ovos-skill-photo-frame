@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; cursor: none; }
+  #stage { position: fixed; inset: -8px; transition: transform 20s linear; }
+  .slide { position: absolute; inset: 0; opacity: 0; overflow: hidden; }
+  .slide.on { opacity: 1; }
+  .slide img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .bg { object-fit: cover; filter: blur(32px) brightness(0.45) saturate(1.1); transform: scale(1.15); }
+  .fg { object-fit: contain; }
+  .fill .fg { object-fit: cover; }
+  .fill .bg { display: none; }
+  .zoom .fg { animation: zoom var(--zoom) ease-in-out forwards; }
+  @keyframes zoom { from { transform: scale(1) translate(0, 0); }
+                    to   { transform: scale(1.09) translate(var(--dx), var(--dy)); } }
+  #corner { position: fixed; right: 3vmin; bottom: 3vmin; text-align: right; color: #fff;
+            font-family: system-ui, "DejaVu Sans", sans-serif; text-shadow: 0 1px 6px rgba(0,0,0,.8);
+            opacity: .85; line-height: 1.15; }
+  #clock { font-size: 7vmin; font-weight: 300; }
+  #date { font-size: 2.8vmin; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="slide"><img class="bg" alt=""><img class="fg" alt=""></div>
+  <div class="slide"><img class="bg" alt=""><img class="fg" alt=""></div>
+</div>
+<div id="corner"><div id="clock"></div><div id="date"></div></div>
+<script>
+// ovos-skill-photo-frame: the pictures are shown here, in the screen's own
+// browser, so nothing goes over the bus while they run. The skill fills in
+// PARAMS:
+//   pictures  [{src, date}]: src a data: or web address, date seconds since 1970 or null
+//   seconds   how long each picture stays (0: the first stays - paused)
+//   fade      seconds the fade from one picture to the next takes
+//   fit       "whole" (the whole picture, a blurred copy behind) or "fill"
+//   zoom      a slow zoom and pan over each picture
+//   clock, date   a small clock / the picture's date in the corner
+//   lang      for the clock and the date
+//   go_on     the first picture was already on the screen: no fade in
+//   lead      the first picture is the one that was on the screen; it stays
+//             lead_stay seconds before the rest follow (and isn't looped)
+//   loop      start again after the last (all the pictures are in this page)
+"use strict";
+const PARAMS = /*PARAMS*/{"pictures": [], "seconds": 20, "fade": 2, "fit": "whole", "zoom": false,
+  "clock": false, "date": false, "lang": "en-US", "go_on": false, "lead": false, "lead_stay": 0,
+  "loop": true}/*END*/;
+
+(function run() {
+  const slides = [...document.querySelectorAll(".slide")];
+  const pictures = PARAMS.pictures;
+  const fade = Math.max(0, PARAMS.fade);
+  const stay = Math.max(0, PARAMS.seconds);
+  let current = -1, layer = 0, timer = null;
+
+  slides.forEach(s => {
+    s.style.transition = `opacity ${fade}s ease-in-out`;
+    if (PARAMS.fit === "fill") s.classList.add("fill");
+    if (PARAMS.zoom && stay) s.classList.add("zoom");
+  });
+
+  // ---- the corner: a clock, the picture's date -------------------------------
+  const clock = document.getElementById("clock"), dateLine = document.getElementById("date");
+  function tick() {
+    if (PARAMS.clock) clock.textContent = new Date().toLocaleTimeString(PARAMS.lang, {hour: "2-digit", minute: "2-digit"});
+  }
+  function showDate(picture) {
+    if (!PARAMS.date || !picture.date) { dateLine.textContent = ""; return; }
+    dateLine.textContent = new Date(picture.date * 1000).toLocaleDateString(PARAMS.lang,
+      {year: "numeric", month: "long", day: "numeric"});
+  }
+  tick();
+  setInterval(tick, 10000);
+
+  // ---- burn-in: the whole picture drifts a few pixels now and then -----------
+  setInterval(() => {
+    const t = Date.now();
+    document.getElementById("stage").style.transform =
+      `translate(${Math.round(Math.sin(t / 97000) * 6)}px, ${Math.round(Math.cos(t / 131000) * 6)}px)`;
+  }, 20000);
+
+  // ---- the pictures -----------------------------------------------------------
+  function load(slide, picture) {
+    const [bg, fg] = slide.querySelectorAll("img");
+    fg.src = picture.src;
+    bg.src = PARAMS.fit === "fill" ? "" : picture.src;
+    // the zoom starts again, towards a new corner
+    fg.style.animation = "none";
+    slide.style.setProperty("--zoom", `${stay + fade * 2}s`);
+    slide.style.setProperty("--dx", `${(Math.random() * 6 - 3).toFixed(1)}%`);
+    slide.style.setProperty("--dy", `${(Math.random() * 6 - 3).toFixed(1)}%`);
+    return fg.decode ? fg.decode() : Promise.resolve();
+  }
+
+  const first = PARAMS.lead ? 1 : 0;           // where a loop starts again
+  function show(index, instant) {
+    if (index >= pictures.length) {
+      if (!PARAMS.loop || pictures.length - first < 2) return;   // the skill sends the next ones
+      index = first;
+    }
+    const next = slides[1 - layer], before = slides[layer];
+    load(next, pictures[index]).then(() => {
+      if (instant) { next.style.transition = "none"; }
+      void next.offsetWidth;                     // let the zoom start again
+      next.querySelector(".fg").style.animation = "";
+      next.classList.add("on");
+      before.classList.remove("on");
+      if (instant) {
+        void getComputedStyle(next).opacity;     // take the change now, without a fade
+        next.style.transition = `opacity ${fade}s ease-in-out`;
+      }
+      layer = 1 - layer;
+      current = index;
+      showDate(pictures[index]);
+      const wait = PARAMS.lead && index === 0 ? PARAMS.lead_stay : stay + fade;
+      if (stay && pictures.length > 1) timer = setTimeout(() => show(current + 1, false), wait * 1000);
+    }, () => {
+      // a picture that won't load is passed over
+      if (pictures.length > 1) timer = setTimeout(() => show(index + 1, instant), 100);
+    });
+  }
+
+  if (pictures.length) show(0, PARAMS.go_on);
+})();
+</script>
+</body>
+</html>

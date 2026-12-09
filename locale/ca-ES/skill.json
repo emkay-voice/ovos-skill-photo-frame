@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-photo-frame.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-photo-frame",
+  "package_name": "ovos-skill-photo-frame",
+  "pip_spec": "ovos-skill-photo-frame",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Marc de fotos",
+  "description": "Les teves pròpies fotos a la pantalla, una a una, fonent-se suaument amb la següent: quan hi ha silenci o tan bon punt ho demanis. Les fotos vénen d'una carpeta o d'una adreça web; en puges de noves al tauler de control, reduïdes i sense la ubicació.",
+  "examples": [
+    "mostra les meves fotos",
+    "mostra les fotos de Summer",
+    "foto següent",
+    "posa en pausa les fotos",
+    "atura les fotos",
+    "desactiva el marc de fotos com a estalvi de pantalla",
+    "quantes fotos tens"
+  ],
+  "tags": [
+    "emkay",
+    "photos",
+    "pictures",
+    "photo-frame",
+    "slideshow",
+    "screensaver"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png"
+}

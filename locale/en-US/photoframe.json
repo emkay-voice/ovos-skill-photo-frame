@@ -1,0 +1,18 @@
+{
+ "say": {
+  "showing": [
+   "Here are your pictures.",
+   "Your pictures."
+  ],
+  "showing_album": "The pictures from {album}.",
+  "no_pictures": "There are no pictures yet. Add some on the photo frame's page in the control panel.",
+  "no_album": "I can't find that album. You have {albums}.",
+  "no_albums": "There are no albums - only loose pictures.",
+  "count": "There are {count} pictures in the photo frame.",
+  "count_albums": "There are {count} pictures in the photo frame, in {albums} albums: {names}.",
+  "off": "Your pictures won't come by themselves now. Say \"show my pictures\" when you want them.",
+  "on": "Your pictures come on the screen when it has been quiet for {minutes} minutes.",
+  "on_empty": "All right - as soon as there are pictures, they'll come when it's quiet.",
+  "and": "and"
+ }
+}

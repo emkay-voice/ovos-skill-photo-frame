@@ -1,0 +1,13 @@
+{"utterance": "erakutsi Summer albumeko argazkiak", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "album.intent", "machine_generated": true}
+{"utterance": "zenbat argazki dituzu", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "zenbat argazki daude argazki markoan", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "zein album dituzu", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "count.intent", "machine_generated": true}
+{"utterance": "desaktibatu argazki markoa pantaila babesle gisa", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "desaktibatu argazki markoa", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "argazkirik ez pantaila babesle gisa", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "aktibatu argazki markoa pantaila babesle gisa", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "aktibatu argazki markoa", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "erabili nire argazkiak pantaila babesle gisa", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "erakutsi nire argazkiak", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "erakutsi gure argazkiak", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "erakutsi argazkiak", "lang": "eu-ES", "skill_id": "ovos-skill-photo-frame.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
