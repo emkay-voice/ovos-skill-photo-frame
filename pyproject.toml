@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-photo-frame"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Your own pictures on the screen, one at a time, fading gently into the next - when it's quiet, or when you ask. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}

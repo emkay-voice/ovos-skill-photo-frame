@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#E05C8A' width='50' height='50' style='vertical-align:bottom'/> Photo Frame
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-photo-frame/main/icon.png' card_color='#E05C8A' width='50' height='50' style='vertical-align:bottom'/> Photo Frame
 
 > **Concept** – an idea being tried out: built, but not yet used day to day.
 > It may change a lot, or be dropped. Not in the Emkay store yet.
