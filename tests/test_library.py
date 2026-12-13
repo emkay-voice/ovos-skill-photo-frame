@@ -54,7 +54,7 @@ def test_strip_jpeg_without_pillow():
 
 
 def test_prepare_without_pillow(monkeypatch):
-    monkeypatch.setattr(library, "Image", None)
+    monkeypatch.setattr(library, "_pillow", lambda: (None, None))
     body, ending, date = library.prepare(photo(100, 80), "x.JPG")
     assert ending == ".jpg" and b"Exif" not in body and date is None
 
