@@ -39,10 +39,17 @@ TYPES = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png",
 #: page too heavy); it is shown from its address if it has one
 MAX_EMBED = 8 * 1024 * 1024
 
-try:                                   # Pillow: shrink, turn, strip, read dates
-    from PIL import Image, ImageOps
-except ImportError:                    # without it pictures are kept as they come,
-    Image = ImageOps = None            # only stripped of their metadata (JPEG)
+def _pillow():
+    """(Image, ImageOps) from Pillow – shrink, turn, strip, read dates – or
+    (None, None): then pictures are kept as they come, only stripped of their
+    metadata (JPEG). Imported when a picture is prepared, not when the skill
+    loads: in Emkay in the browser Pillow is a package fetched the first time
+    it is imported, which can't be done while Emkay starts (#2)."""
+    try:
+        from PIL import Image, ImageOps
+        return Image, ImageOps
+    except ImportError:
+        return None, None
 
 
 # -- the folder ------------------------------------------------------------------
@@ -115,6 +122,7 @@ def prepare(data, name, size=1920, quality=85):
     ending = Path(name).suffix.lower()
     if ending not in ENDINGS:
         raise ValueError("format")
+    Image, ImageOps = _pillow()
     if Image is None:
         if ending in (".jpg", ".jpeg"):
             return strip_jpeg(data), ".jpg", None
