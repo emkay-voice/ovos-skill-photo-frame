@@ -1,0 +1,44 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.photoframe.hidden:
+    when: something else took the screen
+  ovos.photoframe.shown:
+    when: put pictures on the screen from list[start] on
+    data: '{asked, pictures}'
+listens:
+  gui.page.show:
+    does: a skill showed a page – the photo frame steps aside
+  mycroft.gui.screen.close:
+    does: a skill's page closed – starts counting the quiet time again
+  ovos.common_play.player.state:
+    does: follows whether the media player is playing
+  ovos.photoframe.delete:
+    does: 'control panel: deletes an uploaded picture'
+  ovos.photoframe.next:
+    does: 'control panel: the next picture'
+  ovos.photoframe.pictures:
+    does: 'control panel: the pictures, from the folders, addresses and uploads'
+  ovos.photoframe.previous:
+    does: 'control panel: the previous picture'
+  ovos.photoframe.refresh:
+    does: 'control panel: reads the folders and addresses again'
+  ovos.photoframe.show:
+    does: 'control panel: shows a picture now'
+  ovos.photoframe.start:
+    does: 'control panel: starts the photo frame now'
+  ovos.photoframe.status:
+    does: 'control panel: whether the frame is showing, and which picture'
+  ovos.photoframe.stop:
+    does: 'control panel: stops the photo frame'
+  ovos.photoframe.upload:
+    does: 'control panel: takes an uploaded picture'
+  recognizer_loop:record_begin:
+    does: 'someone talks to the assistant, or it speaks: not quiet any more'
+  recognizer_loop:utterance:
+    does: 'someone talks to the assistant, or it speaks: not quiet any more'
+  recognizer_loop:wakeword:
+    does: 'someone talks to the assistant, or it speaks: not quiet any more'
+  speak:
+    does: 'someone talks to the assistant, or it speaks: not quiet any more'
