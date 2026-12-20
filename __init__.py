@@ -31,6 +31,7 @@ import time
 from pathlib import Path
 
 from ovos_bus_client.message import Message
+from ovos_bus_names import add_event_both, is_name
 from ovos_utils import classproperty
 from ovos_utils.log import LOG
 from ovos_utils.process_utils import RuntimeRequirements
@@ -102,7 +103,7 @@ class PhotoFrameSkill(OVOSSkill):
     def initialize(self):
         self._quiet_since = self._clock()
         for msg_type in ACTIVITY:
-            self.add_event(msg_type, self.handle_activity)
+            add_event_both(self, msg_type, self.handle_activity)   # and its ovos.* name, once
         self.add_event("gui.page.show", self.handle_page)
         self.add_event("mycroft.gui.screen.close", self.handle_page_closed)
         self.add_event("ovos.common_play.player.state", self.handle_player_state)
@@ -256,7 +257,7 @@ class PhotoFrameSkill(OVOSSkill):
         """Someone talks to the assistant, or it speaks: not quiet any more.
         A screensaver steps aside; pictures someone asked for stay until
         they're stopped or something else takes the screen."""
-        if message.msg_type == "speak" and message.context.get("skill_id") == self.skill_id:
+        if is_name(message.msg_type, "speak") and message.context.get("skill_id") == self.skill_id:
             return
         self._quiet_since = self._clock()
         if self._shown == "idle":

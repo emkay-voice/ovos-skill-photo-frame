@@ -24,6 +24,7 @@ classifiers = [
 dependencies = [
     "ovos-workshop>=0.0.15,<10.0.0",
     "requests",
+    "ovos-bus-names>=0.1.0a1",
     # makes uploaded pictures smaller and reads their dates; without it (Emkay
     # in the browser, for now) pictures are kept as they come, stripped of
     # their metadata
