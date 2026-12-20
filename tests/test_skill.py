@@ -2,6 +2,8 @@
 it sends to the screen, and the control panel."""
 import base64
 
+import pytest
+
 from ovos_bus_client.message import Message
 
 from conftest import add, params, photo
@@ -34,10 +36,12 @@ def test_no_pictures_no_screensaver(skill):
     assert skill.pages == []
 
 
-def test_a_screensaver_steps_aside_when_someone_speaks(skill, folder):
+@pytest.mark.parametrize("name", ["recognizer_loop:wakeword", "recognizer_loop:record_begin",
+                                  "ovos.listener.record.started", "ovos.utterance.handle", "ovos.utterance.speak"])
+def test_a_screensaver_steps_aside_when_someone_speaks(skill, folder, name):
     add(folder, "a.jpg")
     quiet(skill, 6)
-    skill.bus.emit(Message("recognizer_loop:wakeword", {}))
+    skill.bus.emit(Message(name, {}))
     assert skill.released == 1 and skill._shown is None
     quiet(skill, 2)
     assert len(skill.pages) == 1                      # the quiet minutes start again
