@@ -71,20 +71,46 @@ again – "show my pictures" still works.
 
 ## Settings
 
-On the photo frame's page in the control panel (under Everyday):
+On the photo frame's page in the control panel (under Everyday), and by voice: on and off. The page
+also shows how many pictures there are, lists them (with a filter by album) to show one or delete
+it, and takes uploads.
 
-- **Show my pictures when it's quiet** – on or off (also by voice).
-- **Quiet minutes before they come** – 5 to begin with.
-- **Seconds each picture stays**, **seconds for the fade**.
-- **Order** – shuffled, oldest first, or by album and name.
-- **Fit** – the whole picture with a blurred copy behind, or fill the screen.
-- **Slow zoom**, **a small clock**, **the date the picture was taken**.
-- **Not at night** – from and until when.
-- Under *Advanced*: the **web addresses** and how often they're fetched, **another folder**, and
-  how large and in what quality pictures are kept.
+## Without the control panel
 
-The page also shows how many pictures there are, lists them (with a filter by album) to show one
-or delete it, and takes uploads.
+The settings are in `~/.config/mycroft/skills/ovos-skill-photo-frame.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `enabled` | `true` | Show the pictures when it's quiet |
+| `idle_minutes` | `5` | Quiet minutes before they come, 1–60 |
+| `seconds` | `20` | Seconds each picture stays, 5–300 |
+| `fade` | `2` | Seconds for the fade, 0–6 |
+| `order` | `"shuffle"` | `"shuffle"`, `"date"` (oldest first) or `"name"` (by album and name) |
+| `fit` | `"whole"` | `"whole"`: the whole picture with a blurred copy behind. `"fill"`: fill the screen, the edges may be cut |
+| `zoom` | `false` | Slow zoom over each picture |
+| `clock` | `false` | A small clock in the corner |
+| `date` | `false` | The date the picture was taken |
+| `night` | `false` | Not at night, between `night_from` and `night_to` |
+| `night_from` | `"23:00"` | When the night begins |
+| `night_to` | `"07:00"` | When it ends |
+| `urls` | `[]` | Web addresses to fetch pictures from: a picture, a web folder, an `index.json` or a public Nextcloud share link |
+| `refresh_hours` | `6` | Fetch them again this often, in hours |
+| `folder` | `""` | Your own folder of pictures; sub-folders are albums. `""` is the photo frame's own folder |
+| `size` | `1920` | The longest side a fetched or uploaded picture is kept in, in pixels. `0` keeps it as it is |
+| `quality` | `85` | The JPEG quality it is kept in, 50–95 |
+
+For example, the pictures of a folder, one a minute, and none at night:
+
+```json
+{
+  "folder": "/home/me/Pictures/frame",
+  "seconds": 60,
+  "night": true
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep
+the rest. Changes work at once.
 
 ## How it works
 
